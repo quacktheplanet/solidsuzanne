@@ -93,3 +93,5 @@ under the same terms. Third-party components are listed in
 VGEO is built in spare time. If it is useful to you, you can
 [sponsor it on GitHub](https://github.com/sponsors/quacktheplanet); donations decide
 what comes next on the [roadmap](docs/ROADMAP.md), such as macOS and Linux builds.
+
+You can also support it on [Ko-fi](https://ko-fi.com/madebynodev).
